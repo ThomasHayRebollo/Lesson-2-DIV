@@ -1,0 +1,35 @@
+html {
+  height: 100%;
+  width: 100%;
+
+}
+#container{
+  width: 80%;
+
+  background-color: darkgray;
+  margin: auto;
+  text-align: center;
+}
+
+#header{
+  background-color: darkblue;
+  color: lemonchiffon;
+  height:150px;
+}
+
+#main{
+  height:400px;;
+}
+
+#left{
+  background-color: palegreen;
+}
+
+#center{
+  background-color: palevioletred;
+}
+#footer{
+  background-color: darkcyan;
+color: lemonchiffon;
+  height:150px;
+}
